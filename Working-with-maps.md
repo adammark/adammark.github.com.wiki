@@ -1,24 +1,6 @@
-A warehouse map can display all kinds of data, from inventory levels to traffic patterns. In this section, we'll cover how to load a map, decorate it with annotations, cluster and bin data, and add custom drawings.
+A warehouse map can display all kinds of data, from inventory levels to traffic patterns. In this section, we'll cover how annotate a map, cluster and bin data, and add custom drawings.
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/28193/216771249-da851b28-9591-4327-a696-891a3a9414cc.png">
-
-# Loading a map
-
-Follow these three steps to load and display a warehouse map:
-
-1. **Fetch** the map file from the Map Manager API:
-   ``` ts
-   const url = Directory.MAP_MANAGER_URL + '/map.6rms';
-   const { data, error } = useFetch<ArrayBuffer>(url, { binary: true });
-   ```
-1. **Parse** the map file using the provided hook, which by default returns the first "map stack" (also called a "map chunk" or "work area"):
-    ``` ts
-    const { mapStack } = useMapFile(data);
-    ```
-1. **Render** a map stack using the `<Map>` component exported by `@sixriver/map-element`:
-    ``` jsx
-    <Map mapStack={mapStack} .../>
-    ```
 
 # Annotating a map
 
