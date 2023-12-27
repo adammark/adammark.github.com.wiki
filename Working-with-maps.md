@@ -1,4 +1,4 @@
-A warehouse map can display all kinds of data, from inventory levels to traffic patterns. In this section, we'll cover how annotate a map, cluster and bin data, and add custom drawings.
+A warehouse map can display all kinds of data, from inventory levels to traffic patterns. In this section, we'll cover how to annotate a map, cluster and bin data, and add custom drawings.
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/28193/216771249-da851b28-9591-4327-a696-891a3a9414cc.png">
 
